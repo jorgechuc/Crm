@@ -3,7 +3,7 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              xmlns:viewmodel="clr-namespace:Crm.Maui.ViewModels"
              x:Class="Crm.Maui.Views.CustomerEditPage"
-             Title="Nuevo contacto">
+             Title="{Binding Path=CustomerEditTitle}">
 
     <ContentPage.BindingContext>
         <viewmodel:CustomerEditViewModel/>
@@ -17,21 +17,21 @@
             <Label
                 Text="Nombre del contacto:"/>
             <Entry
-                Text="{Binding Path=Cust.FirstName}"
+                Text="{Binding Path=Customer.FirstName}"
                 Placeholder="P.je., John"
                 Margin="0,0,0,16"
                 BackgroundColor="WhiteSmoke"/>
             <Label
                 Text="Apellidos del contacto:"/>
             <Entry
-                Text="{Binding Path=Cust.LastName}"
+                Text="{Binding Path=Customer.LastName}"
                 Placeholder="P.Ej., Doe"
                 Margin="0,0,0,16"
                 BackgroundColor="WhiteSmoke"/>
             <Label
                 Text="Correo electrónico del contacto:"/>
             <Entry
-                Text="{Binding Path=Cust.Email}"
+                Text="{Binding Path=Customer.Email}"
                 Placeholder="P.ej., jdoe@example.com"
                 Margin="0,0,0,32"
                 BackgroundColor="WhiteSmoke"/>
